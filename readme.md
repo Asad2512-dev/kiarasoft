@@ -1,0 +1,6 @@
+['Super Admin', 'admin@kirasoft.test'], 
+['Shop Admin', 'owner@kirasoft.test'], 
+['Branch Manager', 'manager@kirasoft.test'],
+['Cashier (G-11)', 'cashier@kirasoft.test'], 
+['Cashier (Saddar)', 'cashier2@kirasoft.test'], 
+['Cashier (Bahria)', 'cashier3@kirasoft.test'],
